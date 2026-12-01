@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RESQVISION AI - Disaster intelligence and emergency response platform for India.">
+  <title>RESQVISION AI — See Beyond the Disaster</title>
+  <style>
+    :root { color-scheme: dark; --bg:#07131b; --panel:#10232d; --text:#edf7f7; --muted:#a7bdc3; --accent:#45d6c5; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    header { padding:22px 7%; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #24404a; }
+    .brand { font-weight:800; letter-spacing:2px; color:var(--accent); }
+    nav a { color:var(--muted); text-decoration:none; margin-left:22px; font-size:.92rem; }
+    nav a:hover { color:var(--accent); }
+    main { max-width:1180px; margin:auto; padding:0 24px; }
+    section { padding:76px 0; border-bottom:1px solid #1d3540; }
+    .eyebrow { color:var(--accent); font-size:.78rem; letter-spacing:2px; font-weight:bold; }
+    h1 { font-size:clamp(2.8rem,8vw,6rem); line-height:.98; margin:18px 0; letter-spacing:-3px; }
+    h2 { font-size:clamp(1.8rem,4vw,3rem); line-height:1.15; margin:12px 0 28px; }
+    p { color:var(--muted); max-width:720px; }
+    .hero { min-height:65vh; display:flex; flex-direction:column; justify-content:center; }
+    .hero p { font-size:1.15rem; }
+    .button { display:inline-block; margin:14px 10px 0 0; padding:12px 19px; border:1px solid var(--accent); border-radius:5px; color:var(--accent); text-decoration:none; font-weight:bold; }
+    .button.primary { background:var(--accent); color:#062027; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; }
+    .card { background:var(--panel); border:1px solid #24404a; padding:22px; border-radius:9px; }
+    .card h3 { margin:8px 0; }
+    .card p { margin-bottom:0; font-size:.95rem; }
+    .stat { font-size:2rem; font-weight:800; color:var(--accent); }
+    .tag { display:inline-block; color:#ffd27a; background:#49391b; padding:4px 9px; border-radius:20px; font-size:.8rem; }
+    .map-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:10px; }
+    .map-item { padding:14px; background:#10232d; border-left:3px solid var(--accent); border-radius:4px; }
+    footer { padding:35px 7%; color:var(--muted); text-align:center; }
+    @media(max-width:600px) { header { align-items:flex-start; gap:12px; flex-direction:column; } nav a { margin:0 14px 0 0; } section { padding:55px 0; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">RESQVISION</div>
+    <nav><a href="#threats">Threats</a><a href="#intelligence">AI</a><a href="#map">Disaster map</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">DISASTER INTELLIGENCE FOR INDIA</div>
+      <h1>RESQVISION AI</h1>
+      <h2>SEE BEYOND THE DISASTER.</h2>
+      <p>An intelligent disaster assessment and emergency response platform for India.</p>
+      <div><a class="button primary" href="#intelligence">Explore the platform</a><a class="button" href="#map">View demo data</a></div>
+    </section>
+
+    <section>
+      <div class="eyebrow">02 / INDIA IN FOCUS</div>
+      <h2>28 states. 8 union territories. One watch.</h2>
+      <div class="grid">
+        <div class="card"><div class="stat">28</div><p>States</p></div>
+        <div class="card"><div class="stat">8</div><p>Union territories</p></div>
+        <div class="card"><h3>Demo region · Tamil Nadu</h3><p>Chennai · Flood · <span class="tag">High risk</span><br>13.08°N 80.27°E</p></div>
+      </div>
+    </section>
+
+    <section id="threats">
+      <div class="eyebrow">03 / THREATS WE READ</div>
+      <h2>Understand the risks.</h2>
+      <div class="grid">
+        <article class="card"><h3>🌊 Floods</h3><p>Water spread mapping from aerial imagery.</p></article>
+        <article class="card"><h3>🌀 Cyclones</h3><p>Track, landfall and wind-damage zones.</p></article>
+        <article class="card"><h3>🏚 Earthquakes</h3><p>Structural damage assessment.</p></article>
+        <article class="card"><h3>⛰ Landslides</h3><p>Slope failure and blocked-road assessment.</p></article>
+        <article class="card"><h3>🔥 Forest fires</h3><p>Burn-scar and smoke-plume analysis.</p></article>
+        <article class="card"><h3>🏜 Droughts</h3><p>Vegetation stress monitoring over time.</p></article>
+        <article class="card"><h3>🌉 Infrastructure</h3><p>Bridge, power and road damage assessment.</p></article>
+      </div>
+    </section>
+
+    <section id="intelligence">
+      <div class="eyebrow">04 / AI INTELLIGENCE</div>
+      <h2>Eight agents. One mind.</h2>
+      <div class="grid">
+        <div class="card">Vision</div><div class="card">Object Detection</div>
+        <div class="card">Damage Assessment</div><div class="card">GeoSpatial</div>
+        <div class="card">Risk Analysis</div><div class="card">Priority</div>
+        <div class="card">Response</div><div class="card">Report</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">05 / NAVIC-INSPIRED POSITIONING</div>
+      <h2>Located by India's sky.</h2>
+      <p>NavIC is India's regional satellite navigation system covering India and approximately 1,500 km around it. This page describes a positioning concept only; this visualisation is not connected to NavIC.</p>
+      <span class="tag">VISUALISATION ONLY · NOT CONNECTED TO NAVIC</span>
+    </section>
+
+    <section id="map">
+      <div class="eyebrow">06 / LIVE DISASTER MAP</div>
+      <h2>Every zone. Every second.</h2>
+      <p><span class="tag">DEMONSTRATION DATA — NOT LIVE ALERTS</span></p>
+      <div class="map-list">
+        <div class="map-item">Chennai, Tamil Nadu<br>Flood · High</div>
+        <div class="map-item">Cuddalore, Tamil Nadu<br>Cyclone · High</div>
+        <div class="map-item">Madurai, Tamil Nadu<br>Drought · Medium</div>
+        <div class="map-item">Mumbai, Maharashtra<br>Flood · Medium</div>
+        <div class="map-item">Wayanad, Kerala<br>Landslide · High</div>
+        <div class="map-item">Bhuj, Gujarat<br>Earthquake · Medium</div>
+        <div class="map-item">Puri, Odisha<br>Cyclone · High</div>
+        <div class="map-item">Uttarkashi, Uttarakhand<br>Landslide · Medium</div>
+        <div class="map-item">Guwahati, Assam<br>Flood · High</div>
+        <div class="map-item">Delhi<br>Infrastructure · Low</div>
+        <div class="map-item">Simlipal, Odisha<br>Forest fire · Medium</div>
+        <div class="map-item">Jaipur, Rajasthan<br>Drought · Low</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">07 / IMAGE INTELLIGENCE</div>
+      <h2>Before. After. Understood.</h2>
+      <div class="grid">
+        <div class="card"><h3>FLOODED · 0.94</h3><p>Example AI classification result.</p></div>
+        <div class="card"><h3>ROAD CUT · 0.88</h3><p>Example AI classification result.</p></div>
+      </div>
+      <p>Image upload and AI analysis require the original application's backend and are not included in this static HTML page.</p>
+    </section>
+  </main>
+  <footer><strong>RESQVISION AI</strong><br>SEE BEYOND THE DISASTER.<br>ONE INDIA. ONE INTELLIGENT RESPONSE NETWORK.</footer>
+</body>
+</html>
